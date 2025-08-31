@@ -1,0 +1,50 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes move {
+    0% {
+        background-color: blue;
+        left: 0;
+        top: 0;
+    }
+    25% {
+        background-color: orange;
+        left: 0;
+        top: 200px;
+    }
+    50% {
+        background-color: yellow;
+        left: 200px;
+        top: 200px;
+    }
+    75% {
+        background-color: green;
+        left: 200px;
+        top: 0;
+    }
+    100% {
+        background-color: blue;
+        left: 0;
+        top: 0;
+    }
+}
+
+.box-wrap {
+    width: 300px;
+    height: 300px;
+    position: relative;
+    top: 50vh;
+    left: 50vw;
+    transform: translate(-50%, -50%);
+}
+
+.box {
+    position: absolute;
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    animation: move 4s infinite;
+}
